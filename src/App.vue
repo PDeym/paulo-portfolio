@@ -1,7 +1,7 @@
 
 <template>
 
-  <div class="min-h-screen bg-slate-50 text-slate-900">
+  <div class="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
 
     <header class="sticky top-0 z-50 bg-slate-50/80 backdrop-blur border-b border-slate-200">
       <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -51,6 +51,12 @@
           >
             Contact
           </a>
+          <button
+            @click="toggleTheme"
+            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-lg hover:scale-105 transition-all duration-300"
+          >
+            {{ isDark ? '☀️' : '🌙' }}
+          </button>
         </nav>
       </div>
     </header>
@@ -68,7 +74,7 @@
           Full Stack Developer
         </p>
 
-        <h1 class="text-5xl md:text-7xl font-black tracking-tight leading-tight mb-6 text-slate-900">
+        <h1 class="text-5xl md:text-7xl font-black tracking-tight leading-tight mb-6 text-slate-900 dark:text-white">
           Hey, I’m Paulo!
           <br />
           Welcome to my corner of the internet.
@@ -117,18 +123,19 @@
           </div>
 
           <p class="text-slate-600 leading-relaxed">
-            Senior Software Engineer with <strong>7+ years of professional experience</strong>
-            designing, developing, and maintaining secure, scalable, and
-            database-driven web applications using <strong>PHP, Laravel, Vue.js, React.js,
-            Node.js, MySQL, and PostgreSQL</strong>.
+            
+            Senior Software Engineer with <strong>7+ years of experience</strong>
+            darchitecting, developing, and scaling secure, 
+            high-availability web applications using <strong>PHP, Laravel Lumen, Vue.js, 
+            React.js, Node.js, MySQL, and PostgreSQL.</strong>.
           </p>
 
           <p class="text-slate-600 leading-relaxed">
-            Proven track record in delivering enterprise information systems, RESTful APIs,
-            workflow automation solutions, and performance-optimized applications for
-            mission-critical operational environments. Skilled in full-stack development,
-            system architecture, cloud-based deployment support, and cross-functional
-            collaboration throughout the software development life cycle.
+            Proven track record in <strong>pioneering 5+ mission-critical enterprise
+            systems</strong> from the ground up, now actively deployed nationwide and 
+            serving <strong>100,000+ users</strong>. Expert in <strong>full-stack architecture, RESTful API 
+            design, database optimization, and workflow automation,</strong> consistently 
+            delivering measurable performance gains and resilient software across the full SDLC.
           </p>
 
           <p class="text-slate-600 leading-relaxed">
@@ -137,9 +144,9 @@
           </p>
         </div>
 
-        <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-6">
+        <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-5">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">
+            <div class="w-10 h-10 rounded-2xl bg-emerald-100 dark:bg-emerald-500/20 flex items-center justify-center">
               ⚡
             </div>
             <h2 class="text-2xl font-bold text-slate-900">Tech Stack</h2>
@@ -147,65 +154,57 @@
 
           <div class="space-y-5">
             <div>
-              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">
-                Languages
-              </h3>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-2">Languages</p>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">PHP</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">JavaScript</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">SQL</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Python (Basic)</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">PHP</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">JavaScript</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">SQL</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Python (Basic)</span>
               </div>
             </div>
 
             <div>
-              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">
-                Frameworks
-              </h3>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-2">Frameworks</p>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Laravel</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Vue.js</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">React.js</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Node.js</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">TypeScript</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Laravel</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Vue.js</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">React.js</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Node.js</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">TypeScript</span>
               </div>
             </div>
 
             <div>
-              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">
-                Frontend
-              </h3>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-2">Frontend</p>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">HTML5</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">CSS3</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Tailwind CSS</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Bootstrap 5</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">HTML5</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">CSS3</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Tailwind CSS</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Bootstrap 5</span>
               </div>
             </div>
 
             <div>
-              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">
-                Backend & APIs
-              </h3>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-2">Backend & APIs</p>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">RESTful APIs</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">API Integration</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Authentication</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Authorization</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">RESTful APIs</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">API Integration</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Authentication</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Authorization</span>
               </div>
             </div>
 
             <div>
-              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-2">
                 Tools & Platforms
-              </h3>
+              </p>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Git</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">GitHub</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">GitLab</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">GitHub Actions</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">Docker (Basic)</span>
-                <span class="px-3 py-1 rounded-full bg-slate-100 text-sm font-medium">AWS (Basic)</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Git</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">GitHub</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">GitLab</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">GitHub Actions</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">Docker (Basic)</span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200">AWS (Basic)</span>
               </div>
             </div>
           </div>
@@ -215,13 +214,13 @@
       <!-- PROJECTS -->
       <section id="projects" class="py-24 border-t border-slate-200 scroll-mt-24">
         <div class="text-center mb-12 space-y-3">
-          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600">
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white">
             Projects
-          </p>
-          <h2 class="text-4xl md:text-5xl font-black tracking-tight text-slate-900">
-            Featured Information Systems
           </h2>
-          <p class="text-slate-600 max-w-2xl mx-auto">
+          <h5 class="text-3xl md:text-4xl font-black tracking-tight text-slate-900 dark:text-white">
+            Featured Information Systems
+          </h5>
+          <p class="text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
             Selected enterprise and government-focused information systems designed for healthcare,
             personnel management, logistics, and operational support.
           </p>
@@ -402,40 +401,52 @@ import caapisImage  from './assets/projects/caapis.jpg'
 import sumisImage  from './assets/projects/sumis.jpg'
 import { ref, onMounted, onUnmounted } from 'vue'
 
+const isDark = ref(localStorage.getItem('theme') === 'dark')
+
+const applyTheme = () => {
+  document.documentElement.classList.toggle('dark', isDark.value)
+  localStorage.setItem('theme', isDark.value ? 'dark' : 'light')
+}
+
+const toggleTheme = () => {
+  isDark.value = !isDark.value
+  applyTheme()
+}
+
 const projects = [
   {
     title: 'PA MDPIS',
-    description: 'Centralized medical and dental records, consultation tracking, and healthcare reporting system for military personnel.',
+    description: 'Philippine Army Medical Dental Profile Information System - Centralized medical and dental records, consultation tracking, and healthcare reporting system for military personnel.',
     tech: ['Laravel', 'Vue.js', 'PostgreSQL'],
     image: mdpisImage,
   },
   {
     title: 'PA POMMIS',
-    description: 'Program planning, budgeting, and resource allocation monitoring system for strategic military operations.',
+    description: 'Philippine Army Program Objective Memorandum Management Information System - Program planning, budgeting, and resource allocation monitoring system for strategic military operations.',
     tech: ['Laravel', 'Vue.js', 'MySQL'],
     image: pommisImage,
   },
   {
     title: 'PAHRMIS',
-    description: 'Human resource management platform for personnel records, assignments, promotions, and workforce analytics.',
+    description: 'Philippine Army Human Resource Managment Information System - Human resource management platform for personnel records, assignments, promotions, and workforce analytics.',
     tech: ['Laravel', 'Vue.js', 'PostgreSQL'],
     image: pahrmisImage,
   },
   {
     title: 'PA CMIS',
-    description: 'Career development system for tracking training, eligibility, assignments, and promotion pathways.',
+    description: 'Philippine Army Career Management Information System - Career development system for tracking training, eligibility, assignments, and promotion pathways.',
     tech: ['Laravel', 'Vue.js', 'MySQL'],
     image: cmisImage,
   },
   {
     title: 'CAAPIS',
-    description: 'CAFGU personnel profiling, deployment monitoring, attendance tracking, and operational coordination system.',
+    description: 'CAFGU Active Auxiliary Personnel Information System - CAFGU personnel profiling, deployment monitoring, attendance tracking, and operational coordination system.',
     tech: ['Laravel', 'Vue.js', 'MySQL'],
     image: caapisImage,
   },
   {
     title: 'PA SUMIS',
-    description: 'Inventory, warehouse, requisition, and logistics reporting system for supply accountability and stock management.',
+    description: 'Philippine Army Supply Management Information System - Inventory, warehouse, requisition, and logistics reporting system for supply accountability and stock management.',
     tech: ['Laravel', 'Vue.js', 'PostgreSQL'],
     image: sumisImage,
   },
@@ -490,6 +501,7 @@ const handleScroll = () => {
 }
 
 onMounted(() => {
+  applyTheme()
   window.addEventListener('keydown', handleKeydown)
   window.addEventListener('scroll', handleScroll)
   handleScroll()
