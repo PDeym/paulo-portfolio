@@ -81,10 +81,9 @@
         </h1>
 
         <p class="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed mb-10">
-          I’m a Full Stack Developer with 7+ years of experience building
-          secure, scalable, and database-driven Information Systems for healthcare,
-          human resource management, logistics, and government operations using
-          Laravel, Vue.js, REST APIs, MySQL, and PostgreSQL.
+          I’m a Senior Software Engineer with 7+ years of experience pioneering and scaling secure, 
+          database-driven Information Systems—serving 100,000+ users nationwide across healthcare, 
+          HR, logistics, and government operations using Laravel, Vue.js, React.js, Node.js, MySQL, and PostgreSQL.
         </p>
 
         <div class="flex flex-wrap justify-center gap-4">
